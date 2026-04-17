@@ -1,0 +1,3 @@
+# Java Spring Boot project dependencies
+# Maven dependencies are managed in pom.xml
+# Vue3 frontend dependencies managed in package.json
